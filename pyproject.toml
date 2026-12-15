@@ -8,6 +8,7 @@ dependencies = [
     "pandas>=2.2",
     "matplotlib>=3.9",
     "ipykernel>=6.29",
+    "statsmodels>=0.15.0",
 ]
 
 [dependency-groups]
